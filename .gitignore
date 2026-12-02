@@ -1,0 +1,20 @@
+.claude/
+.agents/
+node_modules/
+*.tmp
+# contexto local do Specsfy (perfil, notas e modelos), fica só na máquina
+.specsfy/
+specs/inbox/
+specs/backlog/
+specs/draft/
+specs/defined/
+specs/planned/
+specs/in-progress/
+specs/review/
+specs.md
+AGENTS.md
+CLAUDE.md
+DESIGNSYSTEM.MD
+INTERFACE.md
+PROJECT.md
+docs/

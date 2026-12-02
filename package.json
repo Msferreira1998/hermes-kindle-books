@@ -1,0 +1,11 @@
+{
+  "name": "livros-kindle",
+  "private": true,
+  "type": "module",
+  "description": "Skill do Hermes Agent: busca livros no Z-Library e manda ao Kindle pelo Telegram",
+  "license": "MIT",
+  "bin": { "livros-kindle": "bin/livros.mjs" },
+  "scripts": {
+    "test:tdd": "node --test tests/*.test.js"
+  }
+}
